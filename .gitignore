@@ -140,6 +140,9 @@ venv.bak/
 # Polar AccessLink tokens and secrets
 tokens_polar.json
 
+# Local TCX encryption keys
+/fake-tcx/keys/
+
 # Spyder project settings
 .spyderproject
 .spyproject
